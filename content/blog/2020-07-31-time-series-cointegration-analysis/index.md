@@ -369,9 +369,9 @@ Where `\(\Delta {\bf y_t} = {\bf y_t} - {\bf y_{t-1}}\)` is the differencing ope
 For a `\(p^{th}\)` -order cointegrated vector autoregressive (VAR) model, the error correction form is (omitting deterministic components; both no intercept or trend in either cointegrating equation or test var), we may rewrite the VAR in the form of Equation <a href="#eqn:johansens"><strong>??</strong></a> [@johansen1991estimation].
 
 For more information refer to:
-- [Eviews documentation](./literatures/johansen_cointegration_eviews.pdf)
-- [Quantstart post](./literatures/johansen_cointegration_quantstart.pdf)
-- [Kevin kotze's post](./literatures/johansen_cointegration_kevin_kotze.pdf)
+- Eviews documentation <!-- file missing: literatures/johansen_cointegration_eviews.pdf -->
+- Quantstart post <!-- file missing: literatures/johansen_cointegration_quantstart.pdf -->
+- Kevin kotze's post <!-- file missing: literatures/johansen_cointegration_kevin_kotze.pdf -->
 
 <!-- equation labeling trick: https://stackoverflow.com/questions/55923290/consistent-math-equation-numbering-in-bookdown-across-pdf-docx-html-output -->
 

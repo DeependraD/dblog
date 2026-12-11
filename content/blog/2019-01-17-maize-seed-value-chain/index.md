@@ -15,7 +15,7 @@ header:
 
 # Introduction
 
-There are a great deal of influencers along the chain of generating finished seed material from a produce offered by farmers. As we discussed earlier in [this post](https://rookie.rbind.io/post/seed-business-process-management-guide/), the process takes on a fairly complex pathway while certification and processing requirements are being met. Carrying out the process requires resources, a large amount of them. This post tries to quantitatively explain a general expense scheme of a typical company in Maize seed business (Note, however, that the concepts generalize well to both Hybrid and OP seeds). So why approach to business management through the cost concept? I'll just bullet point some of the direct benefits of thinking quantitatively.
+There are a great deal of influencers along the chain of generating finished seed material from a produce offered by farmers. As we discussed earlier in [this post](/blog/seed-business-process-management-guide/), the process takes on a fairly complex pathway while certification and processing requirements are being met. Carrying out the process requires resources, a large amount of them. This post tries to quantitatively explain a general expense scheme of a typical company in Maize seed business (Note, however, that the concepts generalize well to both Hybrid and OP seeds). So why approach to business management through the cost concept? I'll just bullet point some of the direct benefits of thinking quantitatively.
 
 1. Cost value can be summarized in terms of monetary units.
 2. Cost is traceable as each unit of inputs having bearing on cost can be studied individually

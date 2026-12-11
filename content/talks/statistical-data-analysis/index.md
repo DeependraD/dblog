@@ -1,27 +1,13 @@
 ---
-author: 
 categories:
 - training
 date: "2021-01-12"
 date_end: "2021-01-13"
 draft: false
 event: Statistical Data Analysis
-# event_url: 
 excerpt: Here I attended a training organized in Kathmandu, Nepal.
 featured: true
-layout: single
-links:
-- icon: door-open
-  icon_pack: fas
-  name: website
-# url:
-- icon: github
-  icon_pack: fab
-  name: code
-# url: 
 location: Kathmandu, Nepal
-show_post_time: false
-subtitle: Testing
 title: Attended -- Statistical Data Analysis training
 ---
 

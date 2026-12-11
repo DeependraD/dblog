@@ -1,14 +1,11 @@
 ---
-author: 
 categories:
 - training
 date: "2018-10-01T14:15:59-06:00"
 date_end: "2018-10-03T14:45:59-06:00"
 draft: false
 excerpt: 
-layout: single
 location: Kathmandu, Nepal
-subtitle: Testing
 title: Attended -- Hybrid Maize Seed Production & Marketing
 ---
 
