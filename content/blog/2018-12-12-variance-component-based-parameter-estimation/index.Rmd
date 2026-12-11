@@ -30,7 +30,7 @@ Variance component models are also suited for analysis of incomplete block desig
 
 ## The dataset
 
-The data is same as introduced earlier in "Design and analysis of balanced randomized complete block (RCBD) experiment" [post](https://rookie.rbind.io/post/design-and-analysis-of-balanced/). It comprises of plant height trait for the maize recorded in multiple replication units, only difference from the earlier post being that the arrangement of observation plots into blocks which are themselves nested within replication will be accounted for. This is the objective of this post: to account for effects of incomplete blocks which was incorporated in the design.
+The data is same as introduced earlier in "Design and analysis of balanced randomized complete block (RCBD) experiment" [post](/blog/design-and-analysis-of-balanced/). It comprises of plant height trait for the maize recorded in multiple replication units, only difference from the earlier post being that the arrangement of observation plots into blocks which are themselves nested within replication will be accounted for. This is the objective of this post: to account for effects of incomplete blocks which was incorporated in the design.
 
 An overview of how the data looks like is shown in Table \@ref(tab:ihyb-height).
 

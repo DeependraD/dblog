@@ -2,3 +2,12 @@
 .Rhistory
 .RData
 .Ruserdata
+# Hugo build output (Netlify builds it)
+/public/
+/resources/
+.hugo_build.lock
+# knitr / blogdown intermediates
+*_cache/
+*.knit.md
+*.utf8.md
+/index.html

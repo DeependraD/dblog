@@ -29,7 +29,7 @@ output:
 
 ## Background
 
-This post is the first in a series of upcoming blog that tries to describe application of a lesser used technique in econometrics -- time series analysis. I make extensive use of datasets available in several R packages -- mostly the `tsibbledata` package. Furthermore, an external package hosted in [github.com/FinYang/tsdl](github.com/FinYang/tsdl) repo will be used.
+This post is the first in a series of upcoming blog that tries to describe application of a lesser used technique in econometrics -- time series analysis. I make extensive use of datasets available in several R packages -- mostly the `tsibbledata` package. Furthermore, an external package hosted in [github.com/FinYang/tsdl](https://github.com/FinYang/tsdl) repo will be used.
 
 
 ```

@@ -5,7 +5,6 @@ categories:
 date: "2018-08-05"
 draft: false
 excerpt: How Nepal embellish a long history of Maize
-layout: single
 subtitle: 
 tags:
 - hybrid
