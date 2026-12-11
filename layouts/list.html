@@ -1,0 +1,22 @@
+{{ partial "header.html" . }}
+
+{{ if .IsHome }}
+<p>{{ site.Params.description }}</p>
+{{ else }}
+<h1>{{ .Title | markdownify }}</h1>
+{{ end }}
+
+{{ .Content }}
+
+<ul>
+  {{ $pages := .Pages }}
+  {{ if .IsHome }}{{ $pages = where site.RegularPages "Section" "in" (slice "blog" "talks" "academia") }}{{ end }}
+  {{ range $pages }}
+  <li>
+    <span class="date">{{ .Date.Format "2006/01/02" }}</span>
+    <a href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a>
+  </li>
+  {{ end }}
+</ul>
+
+{{ partial "footer.html" . }}

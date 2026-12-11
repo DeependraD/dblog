@@ -1,0 +1,18 @@
+{{ partial "header.html" . }}
+<div class="article-meta">
+<h1><span class="title">{{ .Title | markdownify }}</span></h1>
+{{ with .Params.subtitle }}<p class="subtitle">{{ . | markdownify }}</p>{{ end }}
+{{ with .Params.author }}<h2 class="author">{{ . }}</h2>{{ end }}
+{{ if not .Date.IsZero }}<h2 class="date">{{ .Date.Format "2006/01/02" }}{{ with .Params.location }} · {{ . }}{{ end }}</h2>{{ end }}
+</div>
+
+<main>
+{{ with .Resources.GetMatch "featured.*" }}{{ with .Resize "800x webp" }}<p><img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="" loading="lazy"></p>{{ end }}{{ end }}
+{{ .Content }}
+</main>
+
+{{ with .GetTerms "tags" }}
+<p class="terms">Tags: {{ range $i, $t := . }}{{ if $i }}, {{ end }}<a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a>{{ end }}</p>
+{{ end }}
+
+{{ partial "footer.html" . }}

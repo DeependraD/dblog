@@ -1,0 +1,6 @@
+# Old blogdown/Hugo Academic URLs
+/post/*  /blog/:splat  301
+/tipsntricks/*  /blog/  301
+/project/*  /  301
+/contact/  /about/  301
+/contributors/  /about/  301
