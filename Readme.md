@@ -12,7 +12,7 @@ The source repo has its remote on https://github.com/deependraD/dblog.
   
 - Building/serving a desired site, only then move to **deployment** stage.
 
-- Hugo builds the site in public folder with netlify providing the necessary commands and rendering the site.
+- Hugo builds the site in the `public` folder on Netlify. `public/` and `resources/` are not committed.
 
 ## Content addition and modification
 
@@ -24,16 +24,14 @@ The source repo has its remote on https://github.com/deependraD/dblog.
 
 ## Theme
 
-- This theme is a minor tweak of hugo-apero theme (Made by Alison Hill), started with:
+- The site uses [hugo-xmin](https://github.com/yihui/hugo-xmin) (vendored in `themes/hugo-xmin`, see `themes/hugo-xmin/VERSION`).
+- Site-specific overrides live in `layouts/`: page meta tags (`_partials/head_custom.html`), KaTeX loaded only on pages with math (`_partials/foot_custom.html`), and small tweaks to `single.html` / `list.html`.
+- Math is detected automatically; force it on or off with `math: true` / `math: false` in a post's front matter.
+- A page bundle's `featured.jpg` is shown (resized) at the top of the page and used as the social sharing image.
 
-```
-blogdown::new_site(theme = "hugo-apero/hugo-apero",
-                   format = "toml")
-```
-  
 ## Diagnosis and update
 
-Time and again check for hugo updates, especially if the build fails. This could be because of inconsistencies between hugo and blogdown project structure.
+The Hugo version is pinned in two places that must match: `HUGO_VERSION` in `netlify.toml` and `blogdown.hugo.version` in `.Rprofile`. Time and again check for hugo updates, especially if the build fails. This could be because of inconsistencies between hugo and blogdown project structure.
 
 
 ## Notes

@@ -1,0 +1,11 @@
+{{- /* Load KaTeX only on pages with math: set `math: true` in front matter,
+       or it is detected from blogdown's `$...$` inline code and $$ / \( \[ delimiters. */ -}}
+{{- $math := .Params.math -}}
+{{- if eq $math nil }}{{ $math = and .IsPage (findRE "`\\$[^`]+\\$`|\\$\\$|\\\\\\(|\\\\\\[" .RawContent 1) }}{{ end -}}
+{{- if and .IsPage $math }}
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/@xiee/utils/js/math-code.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16/dist/katex.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16/dist/contrib/auto-render.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/@xiee/utils/js/render-katex.min.js" defer></script>
+{{- end }}
